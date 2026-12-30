@@ -1,0 +1,165 @@
+{
+ "shots": [
+  {
+   "file": "lideranca-00.mp4",
+   "dur": 5,
+   "tr": "fade"
+  },
+  {
+   "file": "lideranca-01.mp4",
+   "dur": 5,
+   "tr": "fade"
+  },
+  {
+   "file": "lideranca-02.mp4",
+   "dur": 5,
+   "tr": "diamond"
+  },
+  {
+   "file": "lideranca-03.mp4",
+   "dur": 4,
+   "tr": "fade"
+  },
+  {
+   "file": "lideranca-04.mp4",
+   "dur": 4,
+   "tr": "flash"
+  },
+  {
+   "file": "lideranca-05.mp4",
+   "dur": 4,
+   "tr": "fade"
+  },
+  {
+   "file": "lideranca-06.mp4",
+   "dur": 4,
+   "tr": "fade"
+  },
+  {
+   "file": "lideranca-07.mp4",
+   "dur": 4,
+   "tr": "flash"
+  },
+  {
+   "file": "lideranca-08.mp4",
+   "dur": 4,
+   "tr": "fade"
+  },
+  {
+   "file": "lideranca-09.mp4",
+   "dur": 4.5,
+   "tr": "fade"
+  },
+  {
+   "file": "lideranca-10.mp4",
+   "dur": 3,
+   "tr": "diamond"
+  },
+  {
+   "file": "lideranca-11.mp4",
+   "dur": 4,
+   "tr": "flash"
+  }
+ ],
+ "titles": [
+  {
+   "at": 10,
+   "dur": 120,
+   "lines": [
+    "Gratidão."
+   ],
+   "kind": "big",
+   "label": "ANTES DE TUDO",
+   "accent": 0
+  },
+  {
+   "at": 155,
+   "dur": 110,
+   "lines": [
+    "Fé que",
+    "nos une."
+   ],
+   "kind": "big",
+   "accent": 1
+  },
+  {
+   "at": 295,
+   "dur": 115,
+   "lines": [
+    "Jussara Ferreira"
+   ],
+   "kind": "name",
+   "label": "LIFE PLANNER · REVOLUTION"
+  },
+  {
+   "at": 428,
+   "dur": 105,
+   "lines": [
+    "Eu não estava",
+    "pronta."
+   ],
+   "kind": "big"
+  },
+  {
+   "at": 534,
+   "dur": 105,
+   "lines": [
+    "Eu estava",
+    "disposta."
+   ],
+   "kind": "big",
+   "accent": 1
+  },
+  {
+   "at": 758,
+   "dur": 105,
+   "lines": [
+    "Vendas não",
+    "é dom."
+   ],
+   "kind": "big"
+  },
+  {
+   "at": 864,
+   "dur": 105,
+   "lines": [
+    "É método."
+   ],
+   "kind": "big",
+   "accent": 0
+  },
+  {
+   "at": 978,
+   "dur": 220,
+   "lines": [
+    "Deus.",
+    "Família.",
+    "Disciplina."
+   ],
+   "kind": "big",
+   "label": "NOSSOS VALORES",
+   "accent": 0
+  },
+  {
+   "at": 1209,
+   "dur": 85,
+   "lines": [
+    "Vender é",
+    "servir."
+   ],
+   "kind": "big",
+   "accent": 1
+  },
+  {
+   "at": 1293,
+   "dur": 105,
+   "lines": [
+    "Liderança",
+    "pelo exemplo."
+   ],
+   "kind": "big",
+   "label": "PIJAMA PARTY",
+   "accent": 1
+  }
+ ]
+}

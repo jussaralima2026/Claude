@@ -1,0 +1,131 @@
+{
+ "shots": [
+  {
+   "file": "bastidores-00.mp4",
+   "dur": 3,
+   "tr": "fade"
+  },
+  {
+   "file": "bastidores-01.mp4",
+   "dur": 2.5,
+   "tr": "flash"
+  },
+  {
+   "file": "bastidores-02.mp4",
+   "dur": 3,
+   "tr": "fade"
+  },
+  {
+   "file": "bastidores-03.mp4",
+   "dur": 3,
+   "tr": "diamond"
+  },
+  {
+   "file": "bastidores-04.mp4",
+   "dur": 3,
+   "tr": "fade"
+  },
+  {
+   "file": "bastidores-05.mp4",
+   "dur": 2.5,
+   "tr": "flash"
+  },
+  {
+   "file": "bastidores-06.mp4",
+   "dur": 3,
+   "tr": "fade"
+  },
+  {
+   "file": "bastidores-07.mp4",
+   "dur": 3,
+   "tr": "fade"
+  },
+  {
+   "file": "bastidores-08.mp4",
+   "dur": 4,
+   "tr": "flash"
+  },
+  {
+   "file": "bastidores-09.mp4",
+   "dur": 3,
+   "tr": "fade"
+  },
+  {
+   "file": "bastidores-10.mp4",
+   "dur": 3,
+   "tr": "fade"
+  },
+  {
+   "file": "bastidores-11.mp4",
+   "dur": 3.5,
+   "tr": "diamond"
+  },
+  {
+   "file": "bastidores-12.mp4",
+   "dur": 3,
+   "tr": "flash"
+  }
+ ],
+ "titles": [
+  {
+   "at": 8,
+   "dur": 80,
+   "lines": [
+    "Bastidores"
+   ],
+   "kind": "big",
+   "label": "PIJAMA PARTY",
+   "accent": 0
+  },
+  {
+   "at": 86,
+   "dur": 85,
+   "lines": [
+    "Comida boa."
+   ],
+   "kind": "big",
+   "label": "MESA POSTA",
+   "accent": 0
+  },
+  {
+   "at": 231,
+   "dur": 95,
+   "lines": [
+    "Mimos para",
+    "cada uma."
+   ],
+   "kind": "big",
+   "accent": 1
+  },
+  {
+   "at": 536,
+   "dur": 90,
+   "lines": [
+    "Muitas",
+    "risadas."
+   ],
+   "kind": "big",
+   "accent": 1
+  },
+  {
+   "at": 728,
+   "dur": 120,
+   "lines": [
+    "Aqui ninguém",
+    "cresce sozinha."
+   ],
+   "kind": "big",
+   "accent": 1
+  },
+  {
+   "at": 979,
+   "dur": 85,
+   "lines": [
+    "Isso é",
+    "família."
+   ],
+   "kind": "big",
+   "accent": 1
+  }
+ ]
+}

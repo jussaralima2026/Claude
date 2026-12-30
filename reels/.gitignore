@@ -1,0 +1,5 @@
+remotion/node_modules/
+remotion/out/
+remotion/public/pp/
+*.mp4
+*.mov

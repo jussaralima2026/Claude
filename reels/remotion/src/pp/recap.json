@@ -1,0 +1,137 @@
+{
+ "shots": [
+  {
+   "file": "recap-00.mp4",
+   "dur": 3,
+   "tr": "fade"
+  },
+  {
+   "file": "recap-01.mp4",
+   "dur": 2.5,
+   "tr": "flash"
+  },
+  {
+   "file": "recap-02.mp4",
+   "dur": 2.5,
+   "tr": "fade"
+  },
+  {
+   "file": "recap-03.mp4",
+   "dur": 2.5,
+   "tr": "diamond"
+  },
+  {
+   "file": "recap-04.mp4",
+   "dur": 3,
+   "tr": "flash"
+  },
+  {
+   "file": "recap-05.mp4",
+   "dur": 2.5,
+   "tr": "fade"
+  },
+  {
+   "file": "recap-06.mp4",
+   "dur": 3,
+   "tr": "fade"
+  },
+  {
+   "file": "recap-07.mp4",
+   "dur": 2.5,
+   "tr": "flash"
+  },
+  {
+   "file": "recap-08.mp4",
+   "dur": 3.5,
+   "tr": "fade"
+  },
+  {
+   "file": "recap-09.mp4",
+   "dur": 2.5,
+   "tr": "fade"
+  },
+  {
+   "file": "recap-10.mp4",
+   "dur": 3.5,
+   "tr": "diamond"
+  },
+  {
+   "file": "recap-11.mp4",
+   "dur": 4,
+   "tr": "flash"
+  },
+  {
+   "file": "recap-12.mp4",
+   "dur": 3.5,
+   "tr": "fade"
+  },
+  {
+   "file": "recap-13.mp4",
+   "dur": 3,
+   "tr": "fade"
+  },
+  {
+   "file": "recap-14.mp4",
+   "dur": 2,
+   "tr": "flash"
+  },
+  {
+   "file": "recap-15.mp4",
+   "dur": 3,
+   "tr": "fade"
+  }
+ ],
+ "titles": [
+  {
+   "at": 8,
+   "dur": 80,
+   "lines": [
+    "Pijama",
+    "Party"
+   ],
+   "kind": "big",
+   "label": "REVOLUTION AGENCY",
+   "accent": 1
+  },
+  {
+   "at": 283,
+   "dur": 72,
+   "lines": [
+    "para celebrar."
+   ],
+   "kind": "big",
+   "label": "UMA NOITE",
+   "accent": 0
+  },
+  {
+   "at": 573,
+   "dur": 130,
+   "lines": [
+    "Quem cresce junto,",
+    "celebra junto."
+   ],
+   "kind": "big",
+   "accent": 1
+  },
+  {
+   "at": 830,
+   "dur": 100,
+   "lines": [
+    "Gratidão."
+   ],
+   "kind": "big",
+   "label": "EM PRIMEIRO LUGAR",
+   "accent": 0
+  },
+  {
+   "at": 1033,
+   "dur": 85,
+   "lines": [
+    "Uma família."
+   ],
+   "kind": "big",
+   "label": "NOSSA EQUIPE",
+   "accent": 0
+  }
+ ]
+}
