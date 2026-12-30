@@ -117,7 +117,7 @@ const TitleCard: React.FC<{ t: Title }> = ({ t }) => {
   const out = interpolate(f, [t.dur - 10, t.dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const shift = interpolate(f, [t.dur - 10, t.dur], [0, -30], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const maxLen = Math.max(...t.lines.map((l) => l.length));
-  const size = t.kind === "name" ? 76 : Math.min(150, Math.floor(930 / (0.6 * maxLen)));
+  const size = t.kind === "name" ? 76 : Math.min(150, Math.floor(840 / (0.68 * maxLen)));
   const bar = interpolate(f, [0, 16], [0, 1], { extrapolateRight: "clamp", easing: ease });
   const shade = interpolate(f, [0, 12, t.dur - 10, t.dur], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (

@@ -13,9 +13,9 @@ TITLES = {
            (13,8,85,'NOSSA EQUIPE',['Uma família.'],0,'big')],
  'lideranca': [(0,10,120,'ANTES DE TUDO',['Gratidão.'],0,'big'),
                (1,15,110,None,['Fé que','nos une.'],1,'big'),
-               (2,15,115,'LIFE PLANNER · REVOLUTION',['Jussara Ferreira'],None,'name'),
-               (3,8,105,None,['Eu não estava','pronta.'],None,'big'),
-               (4,4,105,None,['Eu estava','disposta.'],1,'big'),
+               (3,6,100,'LIFE PLANNER · REVOLUTION',['Jussara Ferreira'],None,'name'),
+               (4,4,100,None,['Eu não estava','pronta.'],None,'big'),
+               (5,4,100,None,['Eu estava','disposta.'],1,'big'),
                (6,8,105,None,['Vendas não','é dom.'],None,'big'),
                (7,4,105,None,['É método.'],0,'big'),
                (8,8,220,'NOSSOS VALORES',['Deus.','Família.','Disciplina.'],0,'big'),
@@ -33,9 +33,10 @@ for vid in TR:
     shots = [{'file': f'{vid}-{i:02d}.mp4', 'dur': d, 'tr': TR[vid][i]} for i, (_, _, d) in enumerate(cfg[vid])]
     starts, c = [], 0
     for s in shots: starts.append(c); c += round(s['dur']*FPS) - T
-    titles = []
+    titles = []; last_end = -99
     for (si, off, dur, label, lines, acc, kind) in TITLES[vid]:
-        t = {'at': starts[si]+off, 'dur': dur, 'lines': lines, 'kind': kind}
+        at = max(starts[si]+off, last_end + 8); last_end = at + dur
+        t = {'at': at, 'dur': dur, 'lines': lines, 'kind': kind}
         if label: t['label'] = label
         if acc is not None: t['accent'] = acc
         titles.append(t)
