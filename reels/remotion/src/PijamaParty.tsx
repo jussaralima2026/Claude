@@ -26,7 +26,7 @@ const ease = Easing.out(Easing.cubic);
 
 type Shot = { file: string; dur: number; tr: "fade" | "diamond" | "flash" };
 type Title = { at: number; dur: number; label?: string; lines: string[]; accent?: number; kind?: "big" | "name" };
-export type PPProps = { shots: Shot[]; titles: Title[] };
+export type PPProps = { shots: Shot[]; titles: Title[]; warm?: number };
 
 export const ppLength = (shots: Shot[]) =>
   shots.reduce((a, s) => a + Math.round(s.dur * FPS), 0) - (shots.length - 1) * T + END - T;
@@ -75,7 +75,7 @@ const ShotClip: React.FC<{ shot: Shot; idx: number; len: number }> = ({ shot, id
 };
 
 // ---------- Luz: vazamento dourado, bokeh, vinheta, grão ----------
-const Light: React.FC<{ flashes: number[] }> = ({ flashes }) => {
+const Light: React.FC<{ flashes: number[]; warm: number }> = ({ flashes, warm }) => {
   const f = useCurrentFrame();
   const flash = Math.max(0, ...flashes.map((s) => interpolate(f, [s - 4, s + 2, s + 16], [0, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })));
   const x1 = 30 + 25 * Math.sin(f / 70), y1 = 18 + 10 * Math.cos(f / 90);
@@ -83,7 +83,7 @@ const Light: React.FC<{ flashes: number[] }> = ({ flashes }) => {
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <AbsoluteFill style={{
-        mixBlendMode: "screen", opacity: 0.22 + flash * 0.55,
+        mixBlendMode: "screen", opacity: (0.22 + flash * 0.55) * warm,
         background: `radial-gradient(circle at ${x1}% ${y1}%, rgba(255,196,90,0.85), rgba(255,160,40,0) 45%),
                      radial-gradient(circle at ${x2}% ${y2}%, rgba(232,198,127,0.6), rgba(208,142,0,0) 40%)`,
       }} />
@@ -97,7 +97,7 @@ const Light: React.FC<{ flashes: number[] }> = ({ flashes }) => {
         return <div key={i} style={{
           position: "absolute", left: x, top: y, width: r, height: r, borderRadius: "50%",
           background: "radial-gradient(circle, rgba(255,222,150,0.95), rgba(208,142,0,0) 70%)",
-          filter: "blur(3px)", opacity: tw, mixBlendMode: "screen",
+          filter: "blur(3px)", opacity: tw * (0.5 + 0.5 * warm), mixBlendMode: "screen",
         }} />;
       })}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)" }} />
@@ -178,7 +178,7 @@ const EndCard: React.FC = () => {
 };
 
 // ---------- Composição ----------
-export const PijamaParty: React.FC<PPProps> = ({ shots, titles }) => {
+export const PijamaParty: React.FC<PPProps> = ({ shots, titles, warm = 1 }) => {
   let cursor = 0;
   const starts = shots.map((s) => { const st = cursor; cursor += Math.round(s.dur * FPS) - T; return st; });
   const endStart = cursor;
@@ -190,7 +190,7 @@ export const PijamaParty: React.FC<PPProps> = ({ shots, titles }) => {
           <ShotClip shot={s} idx={i} len={Math.round(s.dur * FPS)} />
         </Sequence>
       ))}
-      <Sequence from={0} durationInFrames={endStart + T}><Light flashes={flashes} /></Sequence>
+      <Sequence from={0} durationInFrames={endStart + T}><Light flashes={flashes} warm={warm} /></Sequence>
       {titles.map((t, i) => (
         <Sequence key={`t${i}`} from={t.at} durationInFrames={t.dur}><TitleCard t={t} /></Sequence>
       ))}
